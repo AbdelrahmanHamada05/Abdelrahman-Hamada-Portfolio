@@ -2,6 +2,11 @@
 
 A responsive, static portfolio website for my engineering work, with downloadable role-specific CVs.
 
+**Portfolio website:** [Open the live site](https://AbdelrahmanHamada05.github.io/Abdelrahman-Hamada-Portfolio/)
+
+> Enable GitHub Pages in **Settings → Pages** (branch `main`, folder `/(root)`) to publish the site at this address.
+
+
 **Primary focus:** Embedded Firmware & Real-Time Systems  
 **Second track:** Digital Design, RTL Verification & FPGA/ASIC Flows
 
