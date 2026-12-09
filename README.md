@@ -4,6 +4,8 @@ A responsive, static portfolio website for my engineering work, with downloadabl
 
 **Portfolio website:** [Open the live site](https://AbdelrahmanHamada05.github.io/Abdelrahman-Hamada-Portfolio/)
 
+**Quick CV links:** [View General CV](assets/cv/Abdelrahman_Hamada_Abdelsamad_CV_Full.pdf) · [View Embedded CV](assets/cv/Abdelrahman_Hamada_Abdelsamad_CV_Embedded_SW.pdf)
+
 > Enable GitHub Pages in **Settings → Pages** (branch `main`, folder `/(root)`) to publish the site at this address.
 
 
@@ -19,7 +21,7 @@ The site is built with plain HTML, CSS, and JavaScript so it can be hosted as a 
 - Overview and engineering focus across embedded firmware and software development
 - Filterable projects across embedded, digital design, and software
 - Experience, education, and achievements
-- Three downloadable CVs: General, Digital IC, and Software Engineering
+- Three downloadable CVs: General, Embedded & Software, and Digital IC
 - Responsive navigation, scroll reveals, and reduced-motion support
 
 
