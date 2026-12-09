@@ -39,6 +39,8 @@ I prepared a provisional pin and peripheral-allocation plan for the CUERT vehicl
 The proposed assignments are candidates, not released wiring. The plan records checks for board/package identity, alternate-function and timer conflicts, connector/jumper routing, sensor electrical levels, and external interface requirements.
 
 [Read the STM32G4 Nucleo pin-planning summary](docs/STM32G4-Nucleo-Pin-Configuration-Plan.md).
+**Full pin-planning workbook:** [Open the Google Sheets document](https://docs.google.com/spreadsheets/d/1Q8lrIdIIrETI6ns2jyzbYoYIYlYsi3h1KrwL7fBuNZo/edit?usp=sharing)
+
 
 ## Run locally
 
