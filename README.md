@@ -7,7 +7,7 @@ A responsive, static portfolio website for my engineering work, with downloadabl
 > Enable GitHub Pages in **Settings → Pages** (branch `main`, folder `/(root)`) to publish the site at this address.
 
 
-**Primary focus:** Embedded Firmware, Embedded & Software Engineering, and Real-Time Systems  
+**Primary focus:** Embedded Firmware & Software Development (including real-time systems)  
 **Second track:** Digital Design, RTL Verification & FPGA/ASIC Flows
 
 ## Visit the portfolio
