@@ -87,6 +87,7 @@
         <h2 class="section-title reveal">Curiosity is the<br><span>starting point.</span></h2>
         <div class="about-text reveal">
           <p>I'm studying Electronics and Communication Engineering at Cairo University. I enjoy working close to the hardware: understanding how peripherals behave, designing reliable firmware, and making separate components work together as one system.</p>
+          <p>I'm also a Firmware Developer with the <a class="inline-link" href="https://github.com/CUERT-dev" target="_blank" rel="noopener">Cairo University Eco-Racing Team (CUERT)</a>, contributing to the team's embedded sensing and actuation development across STM32G4 and ESP32 firmware platforms.</p>
           <p>My main direction is embedded firmware. Alongside it, I develop digital design and verification skills through RTL projects, FPGA work, and digital IC design training.</p>
           <a class="text-link" href="https://github.com/AbdelrahmanHamada05" target="_blank" rel="noopener">Explore my GitHub <span>↗</span></a>
         </div>
@@ -130,7 +131,7 @@
         <p>Projects across embedded systems, digital hardware, and software. Open a repository to explore the implementation details.</p>
       </div>
       <div class="project-toolbar reveal">
-        <span class="project-count">SELECTED PROJECTS <b>— 09</b></span>
+        <span class="project-count">SELECTED PROJECTS <b>— 11</b></span>
         <div class="filters" role="group" aria-label="Filter projects">
           <button class="filter-button is-active" data-filter="all" aria-pressed="true">All work</button>
           <button class="filter-button" data-filter="embedded" aria-pressed="false">Embedded</button>
@@ -140,40 +141,77 @@
       </div>
       <div class="project-grid">
         <article class="project-card reveal" data-category="embedded">
+          <div class="project-visual visual-cuert">
+            <span class="visual-code">CUERT / STM32G4 + ESP32</span>
+            <div class="platform-pair">
+              <div class="platform-node">STM32<span>G431</span></div>
+              <div class="platform-bridge">SENSING<br>FIRMWARE</div>
+              <div class="platform-node esp">ESP32<span>ESP-IDF</span></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta"><span>CUERT · EMBEDDED FIRMWARE</span><span>01</span></div>
+            <h3>CUERT Sensing Firmware — STM32G4 & ESP32</h3>
+            <p>Team firmware work across two sensing-node targets: an STM32G431 NUCLEO-G431RB platform intended for sensor acquisition and CAN telemetry, and a separate ESP32-S platform using ESP-IDF. The public repositories document their respective bring-up baselines; sensor integration remains in development.</p>
+            <div class="project-tags"><span>STM32G431</span><span>ESP32</span><span>CAN</span><span>ESP-IDF</span><span>C / C++</span></div>
+            <div class="project-links">
+              <a href="https://github.com/CUERT-dev/EmbeddedSensingNode" target="_blank" rel="noopener">STM32G4 repository ↗</a>
+              <a href="https://github.com/CUERT-dev/ESP32-Sensing-Node" target="_blank" rel="noopener">ESP32 repository ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card reveal" data-category="embedded">
+          <div class="project-visual visual-pinplan">
+            <span class="visual-code">STM32G4 / NUCLEO-G431RB / PIN PLAN</span>
+            <div class="pin-map">
+              <span>SPI</span><span>I²C</span><span>USART</span><span>FDCAN</span>
+              <span>TIM</span><span>ADC</span><span>GPIO</span><span>EXTI</span>
+            </div>
+            <div class="pin-map-caption">PERIPHERAL ALLOCATION · VALIDATION CHECKS</div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta"><span>HARDWARE PLANNING · CUERT</span><span>02</span></div>
+            <h3>STM32G4 Nucleo Pin-Configuration Plan</h3>
+            <p>Prepared a provisional pin and peripheral-allocation plan for the NUCLEO-G431RB / STM32G431 platform. Organized SPI, I²C, USART, FDCAN, timer, ADC, and GPIO resources, with connector, alternate-function, electrical-compatibility, and open-verification checks.</p>
+            <div class="project-tags"><span>STM32G4</span><span>NUCLEO-G431RB</span><span>CubeMX planning</span><span>Pin mapping</span></div>
+            <a href="https://github.com/AbdelrahmanHamada05/Abdelrahman-Hamada-Portfolio/blob/main/docs/STM32G4-Nucleo-Pin-Configuration-Plan.md" target="_blank" rel="noopener" class="project-link">Read planning summary <span>↗</span></a>
+          </div>
+        </article>
+        <article class="project-card reveal" data-category="embedded">
           <div class="project-visual visual-rtos"><span class="visual-code">RTOS / TASKS / QUEUE</span><div class="visual-chip">µC<span>32</span></div><div class="visual-pulse"></div></div>
-          <div class="project-info"><div class="project-meta"><span>EMBEDDED · FREERTOS</span><span>01</span></div><h3>RTOS Command-to-Actuator Bridge</h3><p>ATmega32 and FreeRTOS command bridge with prioritized tasks, UART parsing, queue communication, watchdog timeout, and a fail-safe output state. PWM outputs are demonstrated with LEDs.</p><div class="project-tags"><span>ATmega32</span><span>FreeRTOS</span><span>UART</span></div><a href="https://github.com/AbdelrahmanHamada05/cuert-rtos-bridge" target="_blank" rel="noopener" class="project-link">View repository <span>↗</span></a></div>
+          <div class="project-info"><div class="project-meta"><span>EMBEDDED · FREERTOS</span><span>03</span></div><h3>RTOS Command-to-Actuator Bridge</h3><p>ATmega32 and FreeRTOS command bridge with prioritized tasks, UART parsing, queue communication, watchdog timeout, and a fail-safe output state. PWM outputs are demonstrated with LEDs.</p><div class="project-tags"><span>ATmega32</span><span>FreeRTOS</span><span>UART</span></div><a href="https://github.com/AbdelrahmanHamada05/cuert-rtos-bridge" target="_blank" rel="noopener" class="project-link">View repository <span>↗</span></a></div>
         </article>
         <article class="project-card reveal" data-category="embedded">
           <div class="project-visual visual-vehicle"><span class="visual-code">ECU A ↔ UART ↔ ECU B</span><div class="node node-a">HMI</div><div class="bus-line"></div><div class="node node-b">ECU</div><div class="bus-pulse"></div></div>
-          <div class="project-info"><div class="project-meta"><span>EMBEDDED · MULTI-ECU</span><span>02</span></div><h3>Vehicle Fault Detection System</h3><p>Two ATmega32 ECUs exchange sensor and diagnostic data over UART, with LCD/keypad HMI and external EEPROM fault logging.</p><div class="project-tags"><span>AVR C</span><span>UART</span><span>EEPROM</span></div><a href="https://github.com/AbdelrahmanHamada05/Vehicle_Fault_Detection_System" target="_blank" rel="noopener" class="project-link">View repository <span>↗</span></a></div>
+          <div class="project-info"><div class="project-meta"><span>EMBEDDED · MULTI-ECU</span><span>04</span></div><h3>Vehicle Fault Detection System</h3><p>Two ATmega32 ECUs exchange sensor and diagnostic data over UART, with LCD/keypad HMI and external EEPROM fault logging.</p><div class="project-tags"><span>AVR C</span><span>UART</span><span>EEPROM</span></div><a href="https://github.com/AbdelrahmanHamada05/Vehicle_Fault_Detection_System" target="_blank" rel="noopener" class="project-link">View repository <span>↗</span></a></div>
         </article>
         <article class="project-card reveal" data-category="embedded">
           <div class="project-visual visual-home"><span class="visual-code">SENSE / CONTROL / ALERT</span><div class="sensor-rings"><i></i><i></i><i></i></div><div class="sensor-core">S</div></div>
-          <div class="project-info"><div class="project-meta"><span>EMBEDDED · AUTOMATION</span><span>03</span></div><h3>Smart Home Automation</h3><p>Sensor-based home automation using ADC readings, temperature and light sensing, PWM fan control, LCD feedback, and alert outputs.</p><div class="project-tags"><span>ATmega32</span><span>ADC</span><span>PWM</span></div><a href="https://github.com/AbdelrahmanHamada05/Smart-Home-System" target="_blank" rel="noopener" class="project-link">View repository <span>↗</span></a></div>
+          <div class="project-info"><div class="project-meta"><span>EMBEDDED · AUTOMATION</span><span>05</span></div><h3>Smart Home Automation</h3><p>Sensor-based home automation using ADC readings, temperature and light sensing, PWM fan control, LCD feedback, and alert outputs.</p><div class="project-tags"><span>ATmega32</span><span>ADC</span><span>PWM</span></div><a href="https://github.com/AbdelrahmanHamada05/Smart-Home-System" target="_blank" rel="noopener" class="project-link">View repository <span>↗</span></a></div>
         </article>
         <article class="project-card reveal" data-category="embedded">
           <div class="project-visual visual-parking"><span class="visual-code">DISTANCE / CAPTURE / ALERT</span><div class="radar-sweep"></div><div class="radar-target"></div><div class="radar-base"></div></div>
-          <div class="project-info"><div class="project-meta"><span>EMBEDDED · TIMER INPUT CAPTURE</span><span>04</span></div><h3>Car Parking Assistance</h3><p>Ultrasonic distance measurement using Timer1 input capture, with LCD feedback and proximity alerts for a parking-assistance prototype.</p><div class="project-tags"><span>ATmega32</span><span>HC-SR04</span><span>Timers</span></div><a href="https://github.com/AbdelrahmanHamada05/Car-Parking-System" target="_blank" rel="noopener" class="project-link">View repository <span>↗</span></a></div>
+          <div class="project-info"><div class="project-meta"><span>EMBEDDED · TIMER INPUT CAPTURE</span><span>06</span></div><h3>Car Parking Assistance</h3><p>Ultrasonic distance measurement using Timer1 input capture, with LCD feedback and proximity alerts for a parking-assistance prototype.</p><div class="project-tags"><span>ATmega32</span><span>HC-SR04</span><span>Timers</span></div><a href="https://github.com/AbdelrahmanHamada05/Car-Parking-System" target="_blank" rel="noopener" class="project-link">View repository <span>↗</span></a></div>
         </article>
         <article class="project-card reveal" data-category="digital">
           <div class="project-visual visual-system"><span class="visual-code">COMPUTE DOMAIN / UART DOMAIN</span><div class="block-diagram"><i>ALU</i><i>REG</i><i>FIFO</i><i>UART</i></div><div class="diagram-lines"></div></div>
-          <div class="project-info"><div class="project-meta"><span>DIGITAL DESIGN · MULTI-CLOCK</span><span>05</span></div><h3>Multi-Clock-Domain Full Design System</h3><p>Multi-block digital design with ALU, register file, asynchronous FIFO, clock gating, synchronizers, and UART blocks across clock domains.</p><div class="project-tags"><span>Verilog</span><span>CDC</span><span>ASIC Flow</span></div><a href="https://github.com/AbdelrahmanHamada05/Full-Design-System" target="_blank" rel="noopener" class="project-link">View repository <span>↗</span></a></div>
+          <div class="project-info"><div class="project-meta"><span>DIGITAL DESIGN · MULTI-CLOCK</span><span>07</span></div><h3>Multi-Clock-Domain Full Design System</h3><p>Multi-block digital design with ALU, register file, asynchronous FIFO, clock gating, synchronizers, and UART blocks across clock domains.</p><div class="project-tags"><span>Verilog</span><span>CDC</span><span>ASIC Flow</span></div><a href="https://github.com/AbdelrahmanHamada05/Full-Design-System" target="_blank" rel="noopener" class="project-link">View repository <span>↗</span></a></div>
         </article>
         <article class="project-card reveal" data-category="digital">
           <div class="project-visual visual-dsp"><span class="visual-code">DSP48A1 / PIPELINED DATAPATH</span><div class="wave-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-          <div class="project-info"><div class="project-meta"><span>DIGITAL DESIGN · FPGA</span><span>06</span></div><h3>DSP48A1 Arithmetic Unit</h3><p>Parameterized Verilog arithmetic datapath with configurable pipelining and FPGA-oriented implementation work.</p><div class="project-tags"><span>Verilog</span><span>Vivado</span><span>QuestaSim</span></div><a href="https://github.com/AbdelrahmanHamada05/DSP48A1" target="_blank" rel="noopener" class="project-link">View repository <span>↗</span></a></div>
+          <div class="project-info"><div class="project-meta"><span>DIGITAL DESIGN · FPGA</span><span>08</span></div><h3>DSP48A1 Arithmetic Unit</h3><p>Parameterized Verilog arithmetic datapath with configurable pipelining and FPGA-oriented implementation work.</p><div class="project-tags"><span>Verilog</span><span>Vivado</span><span>QuestaSim</span></div><a href="https://github.com/AbdelrahmanHamada05/DSP48A1" target="_blank" rel="noopener" class="project-link">View repository <span>↗</span></a></div>
         </article>
         <article class="project-card reveal" data-category="digital">
           <div class="project-visual visual-spi"><span class="visual-code">SPI MODE 0 / SERIAL I/O</span><div class="signal-lines"><i></i><i></i><i></i><i></i></div><div class="signal-labels">SCLK&nbsp;&nbsp; MOSI&nbsp;&nbsp; MISO&nbsp;&nbsp; CS</div></div>
-          <div class="project-info"><div class="project-meta"><span>DIGITAL DESIGN · INTERFACE</span><span>07</span></div><h3>SPI Slave RTL</h3><p>SPI Mode 0 slave exercise covering serial data handling, protocol control, and a self-checking testbench. The latest source revision still needs simulator verification.</p><div class="project-tags"><span>Verilog</span><span>SPI</span><span>Testbench</span></div><a href="https://github.com/AbdelrahmanHamada05/SPI" target="_blank" rel="noopener" class="project-link">View repository <span>↗</span></a></div>
+          <div class="project-info"><div class="project-meta"><span>DIGITAL DESIGN · INTERFACE</span><span>09</span></div><h3>SPI Slave RTL</h3><p>SPI Mode 0 slave exercise covering serial data handling, protocol control, and a self-checking testbench. The latest source revision still needs simulator verification.</p><div class="project-tags"><span>Verilog</span><span>SPI</span><span>Testbench</span></div><a href="https://github.com/AbdelrahmanHamada05/SPI" target="_blank" rel="noopener" class="project-link">View repository <span>↗</span></a></div>
         </article>
         <article class="project-card reveal" data-category="digital">
           <div class="project-visual visual-uart"><span class="visual-code">UART / TX + RX</span><div class="uart-frame"><b>START</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b>STOP</b></div></div>
-          <div class="project-info"><div class="project-meta"><span>DIGITAL DESIGN · SERIAL LINK</span><span>08</span></div><h3>UART Transmitter & Receiver</h3><p>Separate UART TX and RX RTL blocks with parity handling, receiver sampling logic, and testbenches. Latest updates are awaiting simulator verification.</p><div class="project-tags"><span>Verilog</span><span>UART</span><span>RTL</span></div><a href="https://github.com/AbdelrahmanHamada05/UART_Project" target="_blank" rel="noopener" class="project-link">View repository <span>↗</span></a></div>
+          <div class="project-info"><div class="project-meta"><span>DIGITAL DESIGN · SERIAL LINK</span><span>10</span></div><h3>UART Transmitter & Receiver</h3><p>Separate UART TX and RX RTL blocks with parity handling, receiver sampling logic, and testbenches. Latest updates are awaiting simulator verification.</p><div class="project-tags"><span>Verilog</span><span>UART</span><span>RTL</span></div><a href="https://github.com/AbdelrahmanHamada05/UART_Project" target="_blank" rel="noopener" class="project-link">View repository <span>↗</span></a></div>
         </article>
         <article class="project-card reveal" data-category="software">
           <div class="project-visual visual-resource"><span class="visual-code">RE:SOURCE / MISSION TRAINER</span><div class="planet planet-one"></div><div class="planet planet-two"></div><div class="planet-orbit"></div><div class="planet-caption">LUNAR OUTPOST 01</div></div>
-          <div class="project-info"><div class="project-meta"><span>SOFTWARE · NASA SPACE APPS</span><span>09</span></div><h3>RE:SOURCE — Junior Astronaut Mission Trainer</h3><p>Team project built for NASA Space Apps Challenge Cairo 2026: a lunar-outpost resource-management game. Local Winner, top 30 out of 600 teams.</p><div class="project-tags"><span>Next.js</span><span>JavaScript</span><span>Electron</span></div><a href="https://github.com/AbdelrahmanHamada05/RE-SOURCE" target="_blank" rel="noopener" class="project-link">View repository <span>↗</span></a></div>
+          <div class="project-info"><div class="project-meta"><span>SOFTWARE · NASA SPACE APPS</span><span>11</span></div><h3>RE:SOURCE — Junior Astronaut Mission Trainer</h3><p>Team project built for NASA Space Apps Challenge Cairo 2026: a lunar-outpost resource-management game. Local Winner, top 30 out of 600 teams.</p><div class="project-tags"><span>Next.js</span><span>JavaScript</span><span>Electron</span></div><a href="https://github.com/AbdelrahmanHamada05/RE-SOURCE" target="_blank" rel="noopener" class="project-link">View repository <span>↗</span></a></div>
         </article>
       </div>
       <div class="more-work reveal"><span>MORE WORK INCLUDES MATLAB COMMUNICATION SYSTEMS & OTHER MICROCONTROLLER PROJECTS.</span><a href="https://github.com/AbdelrahmanHamada05" target="_blank" rel="noopener" class="text-link">Browse all repositories <span>↗</span></a></div>
@@ -186,7 +224,7 @@
         <p>Engineering is collaborative. These experiences have shaped how I approach design, implementation, and communication.</p>
       </div>
       <div class="timeline">
-        <article class="timeline-item reveal"><div class="timeline-date">AUG 2026 — PRESENT</div><div class="timeline-marker"></div><div class="timeline-content"><span class="timeline-type">ENGINEERING TEAM</span><h3>Firmware Developer · Cairo University Eco-Racing Team</h3><p>Working on embedded sensing and actuating systems, including STM32/ESP32 integration and CAN-controller interfacing in a collaborative Git workflow.</p></div></article>
+        <article class="timeline-item reveal"><div class="timeline-date">AUG 2026 — PRESENT</div><div class="timeline-marker"></div><div class="timeline-content"><span class="timeline-type">ENGINEERING TEAM</span><h3>Firmware Developer · Cairo University Eco-Racing Team</h3><p>Working on embedded sensing and actuating systems, including STM32/ESP32 firmware platforms and CAN-related system integration in a collaborative Git workflow.</p><a class="text-link" href="https://github.com/CUERT-dev" target="_blank" rel="noopener">Explore CUERT repositories <span>↗</span></a></div></article>
         <article class="timeline-item reveal"><div class="timeline-date">2026</div><div class="timeline-marker"></div><div class="timeline-content"><span class="timeline-type">COMPETITION · LOCAL WINNER</span><h3>NASA Space Apps Challenge Cairo</h3><p>Contributed to RE:SOURCE, a team-built lunar mission trainer. Recognized as a Local Winner, in the top 30 teams out of 600.</p></div></article>
         <article class="timeline-item reveal"><div class="timeline-date">SEP 2025 — JUL 2026</div><div class="timeline-marker"></div><div class="timeline-content"><span class="timeline-type">MENTORSHIP</span><h3>Student Mentor · DOSS Student Committee</h3><p>Supported incoming engineering students with study strategies, planning, and adapting to university life.</p></div></article>
         <article class="timeline-item reveal"><div class="timeline-date">2025 — 2026</div><div class="timeline-marker"></div><div class="timeline-content"><span class="timeline-type">TECHNICAL TRAINING</span><h3>Embedded, FPGA, Digital IC & Verification Training</h3><p>Developed practical skills across AVR firmware, Verilog/SystemVerilog, RTL verification, FPGA development, and digital implementation concepts.</p></div></article>
