@@ -53,6 +53,12 @@ The pin assignments are **provisional candidates**. The workbook explicitly call
 
 This portfolio summary describes the planning and resource-allocation work. It does not claim that every proposed connection has been wired, energized, or validated on the vehicle.
 
+## Full planning workbook
+
+[Open the STM32G4 Nucleo pin-configuration workbook in Google Sheets](https://docs.google.com/spreadsheets/d/1Q8lrIdIIrETI6ns2jyzbYoYIYlYsi3h1KrwL7fBuNZo/edit?usp=sharing).
+
+The linked sheet is the detailed planning workbook; review its provisional status and unresolved verification notes before treating candidate pins as released wiring.
+
 ## Related CUERT firmware repositories
 
 - [STM32G431 Embedded Sensing Node](https://github.com/CUERT-dev/EmbeddedSensingNode)
