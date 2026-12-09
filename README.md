@@ -7,7 +7,7 @@ A responsive, static portfolio website for my engineering work, with downloadabl
 > Enable GitHub Pages in **Settings → Pages** (branch `main`, folder `/(root)`) to publish the site at this address.
 
 
-**Primary focus:** Embedded Firmware & Real-Time Systems  
+**Primary focus:** Embedded Firmware, Embedded & Software Engineering, and Real-Time Systems  
 **Second track:** Digital Design, RTL Verification & FPGA/ASIC Flows
 
 ## Visit the portfolio
@@ -16,12 +16,17 @@ The site is built with plain HTML, CSS, and JavaScript so it can be hosted as a 
 
 ## What's inside
 
-- Overview and engineering focus
+- Overview and engineering focus across embedded firmware and software development
 - Filterable projects across embedded, digital design, and software
 - Experience, education, and achievements
 - Three downloadable CVs: General, Digital IC, and Software Engineering
 - Responsive navigation, scroll reveals, and reduced-motion support
 
+
+## Experience and technical instruction
+
+- **IEEE CUSB RAS Branch — Embedded Systems Member & Instructor (Nov 2026–Present):** helping students preparing to apply develop their embedded-systems skills through technical sessions and projects.
+- **Cairo University Eco-Racing Team (CUERT) — Firmware Developer (Aug 2026–Present):** contributing to embedded sensing and actuating systems across the team's STM32G4 and ESP32 firmware platforms.
 
 ## CUERT team firmware work
 
