@@ -1,13 +1,19 @@
 # CV PDF files
 
-The portfolio has three CV slots. Upload the corresponding PDF files to this folder with these exact names:
+The portfolio links directly to the three PDF files stored in this folder. Keep the filenames unchanged unless you also update the links in `index.html` and the repository README.
 
-| Portfolio card | Required filename |
+| Portfolio card | PDF filename |
 |---|---|
-| General CV | `Abdelrahman-Hamada-General-CV.pdf` |
-| Digital IC CV | `Abdelrahman-Hamada-Digital-IC-CV.pdf` |
-| Software Engineering CV | `Abdelrahman-Hamada-Software-Engineering-CV.pdf` |
+| General CV | [`Abdelrahman_Hamada_Abdelsamad_CV_Full.pdf`](Abdelrahman_Hamada_Abdelsamad_CV_Full.pdf) |
+| Embedded & Software CV | [`Abdelrahman_Hamada_Abdelsamad_CV_Embedded_SW.pdf`](Abdelrahman_Hamada_Abdelsamad_CV_Embedded_SW.pdf) |
+| Digital IC CV | [`Abdelrahman_Hamada_Abdelsamad_CV_Digital_IC.pdf`](Abdelrahman_Hamada_Abdelsamad_CV_Digital_IC.pdf) |
 
-The portfolio's download links are intentionally marked as pending until these files exist, so visitors do not land on broken links.
+## Where the links appear
 
-**Before publishing:** review the PDFs for personal details you do not want public. The uploaded source CVs include a personal phone number and a specific residential area; consider removing those details from public copies while keeping your professional email.
+- The hero section at the top of the portfolio has separate **View General CV** and **View Embedded CV** links.
+- The Documents section contains working PDF links for all three CV versions.
+- The repository README also starts with direct links to the General and Embedded CVs.
+
+## Before sharing
+
+This repository is public, so these PDF files are publicly accessible. Review each CV for personal contact or location details that you do not want publicly visible before sharing the portfolio.
