@@ -22,6 +22,24 @@ The site is built with plain HTML, CSS, and JavaScript so it can be hosted as a 
 - Three downloadable CVs: General, Digital IC, and Software Engineering
 - Responsive navigation, scroll reveals, and reduced-motion support
 
+
+## CUERT team firmware work
+
+I contribute to firmware development with the [Cairo University Eco-Racing Team (CUERT)](https://github.com/CUERT-dev). The public CUERT organization includes two related but separate sensing-node firmware targets:
+
+- **[STM32G431 Embedded Sensing Node](https://github.com/CUERT-dev/EmbeddedSensingNode)** — targets the NUCLEO-G431RB and documents the sensing-node architecture intended for sensor acquisition and CAN telemetry. Its public README currently describes an on-board LED bring-up baseline.
+- **[ESP32 Sensing Node](https://github.com/CUERT-dev/ESP32-Sensing-Node)** — a separate ESP32-S / ESP-IDF firmware baseline. Its public README currently describes a periodic startup heartbeat; sensor pins are not configured in that starter state.
+
+These are distinct MCU firmware repositories within the team's broader embedded work, not a claim that the two boards already operate as one completed integrated system.
+
+## STM32G4 Nucleo pin-configuration planning
+
+I prepared a provisional pin and peripheral-allocation plan for the CUERT vehicle architecture, assuming **NUCLEO-G431RB / STM32G431RBT6 on MB1367**. The planning work organizes SPI, I²C, USART, FDCAN, timer, ADC, GPIO, and EXTI resources across the sensing and actuating nodes, with supporting interface summaries, module connector references, and open verification items.
+
+The proposed assignments are candidates, not released wiring. The plan records checks for board/package identity, alternate-function and timer conflicts, connector/jumper routing, sensor electrical levels, and external interface requirements.
+
+[Read the STM32G4 Nucleo pin-planning summary](docs/STM32G4-Nucleo-Pin-Configuration-Plan.md).
+
 ## Run locally
 
 Open `index.html` in a browser, or serve the directory with any static file server.
